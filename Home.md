@@ -18,6 +18,11 @@
 
 ***
 
+#### 29-09-2015
+[bash + mysql + php](https://github.com/theworlddecoded/linux-server/wiki/bash---mysql---php)
+
+***
+
 #### 13-09-2013
 [mail server](https://github.com/theworlddecoded/linux-server/wiki/mail-server)
 
