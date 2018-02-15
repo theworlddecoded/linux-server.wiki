@@ -9,7 +9,10 @@ dpkg --list | grep sendmail
 //--purge = remove including setttings and configuration
 apt-get purge apache2 apache2-doc apache2-mpm-prefork apache2-utils apache2.2-bin apache2.2-common
 apt-get purge sendmail sendmail-base sendmail-bin sendmail-cf sendmail-doc
+```
 
+#### install packages
+```less
 apt-get update
 apt-get install nmap git screen mytop pfqueue postfix lighttpd mysql-server php php-mysql php7.0-cgi php7.0-fpm php7.0-gd
 ```
