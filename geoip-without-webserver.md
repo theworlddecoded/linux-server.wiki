@@ -11,3 +11,10 @@ apt-get install tclgeoip libgeo-ip-perl libgeoip1 libgeoip-dev geoip-database ph
 ```less
 geoip.custom_directory = /usr/share/GeoIP/
 ```
+
+```
+php7.0-dev
+geoip-bin
+geoip-dbg
+geoip-database-extra
+geoip-beta
