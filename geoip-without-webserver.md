@@ -12,9 +12,12 @@ apt-get install tclgeoip libgeo-ip-perl libgeoip1 libgeoip-dev geoip-database ph
 geoip.custom_directory = /usr/share/GeoIP/
 ```
 
+>print_r(geoip_record_by_name('php.net'));
+
 ```
 php7.0-dev
 geoip-bin
 geoip-dbg
 geoip-database-extra
 geoip-beta
+
