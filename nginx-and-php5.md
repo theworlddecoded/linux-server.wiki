@@ -34,5 +34,5 @@ server {
 	}
 }
 ```
-#### how to use NGIX as proxy for many webservers
+#### How to use NGIX as proxy for many webservers
 https://www.cyberciti.biz/tips/using-nginx-as-reverse-proxy.html
