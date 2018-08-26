@@ -16,7 +16,7 @@ apt-get purge sendmail sendmail-base sendmail-bin sendmail-cf sendmail-doc
 apt-get update
 apt-get install nmap git screen mytop pfqueue postfix lighttpd mysql-server php php-mysql php7.0-cgi php7.0-fpm php7.0-gd
 ```
->nano /etc/php/7.0/cgi/php.ini
+
 ```less
 lighttpd-enable-mod 
 fastcgi-php
