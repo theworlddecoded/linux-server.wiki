@@ -1,4 +1,4 @@
-### Error like: "disconnected no supported authentication methods available"
+### Error like: "Disconnected: no supported authentication methods available (server sent: publickey)"
 ```bash
 nano /etc/ssh/sshd_config
 ```
