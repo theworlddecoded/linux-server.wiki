@@ -1,3 +1,8 @@
+#### 05-02-2019
+[webserver , Ubuntu 18.04 , nginx , php7 , mysql]()
+
+***
+
 #### 20-11-2018
 [cannot connect to ssh](https://github.com/theworlddecoded/linux-server/wiki/cannot-connect-to-ssh)
 
