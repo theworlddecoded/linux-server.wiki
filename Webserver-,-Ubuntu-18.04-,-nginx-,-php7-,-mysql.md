@@ -7,7 +7,7 @@ apt install nmap zip unzip
 ```
 
 ```less
-apt-get install nginx php7.2-cgi php7.2-fpm php7.2-zip php7.2-mbstring
+apt-get install nginx php7.2-cgi php7.2-fpm php7.2-zip php7.2-mbstring php7.2-mysql
 ```
 
 ```less
