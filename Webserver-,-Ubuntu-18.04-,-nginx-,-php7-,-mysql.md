@@ -3,6 +3,10 @@ apt-get update
 ```
 
 ```less
+apt install nmap
+```
+
+```less
 apt-get install nginx php7.2-cgi php7.2-fpm
 ```
 
