@@ -1,5 +1,9 @@
 ```less
-apt-get install ngix php7.2-cgi php7.2-fpm
+apt-get update
+```
+
+```less
+apt-get install nginx php7.2-cgi php7.2-fpm
 ```
 
 ```less
