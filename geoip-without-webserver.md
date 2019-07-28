@@ -5,7 +5,6 @@ apt-get install tclgeoip libgeo-ip-perl libgeoip1 libgeoip-dev geoip-database ph
 
 ```
 geoip-bin
-geoip-dbg
 geoip-database-extra
-geoip-beta
+
 
