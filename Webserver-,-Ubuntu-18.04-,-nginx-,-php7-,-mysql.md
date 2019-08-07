@@ -17,14 +17,10 @@ server {
     listen 80;
     listen [::]:80;
 
-    root /var/www/html/public;
-    index index.php index.html index.htm index.nginx-debian.html;
+    root /var/www/html;
+    index index.php index.html;
 
     server_name csservers.ro;
-
-    location / {
-    try_files $uri $uri/ /index.php$is_args$args;
-    }
 
     location ~ \.php$ {
       try_files $uri /index.php =404;
@@ -37,5 +33,15 @@ server {
     location ~ /\.ht {
         deny all;
     }
+
+    rewrite ^/images/maps/(.*).jpg$ /images/maps/$1.jpg last;	
+    rewrite ^/prism.js$ /prism.js last;
+    rewrite ^/prism.css$ /prism.css last;
+    rewrite ^/cod-sursa$ /cod_sursa.php last;
+    rewrite ^/cod-sursa/css.sma$ /sursa.php last;
+    rewrite ^/$ /index.php last;
+    rewrite ^/evidenta/([a-z-0-9\.]+)$ /server.php?dns=$1 last;
+    
+    return 404;
 }
 ```
