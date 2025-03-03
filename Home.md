@@ -1,8 +1,3 @@
-#### 20-11-2018
-[cannot connect to ssh](https://github.com/theworlddecoded/linux-server/wiki/cannot-connect-to-ssh)
-
-***
-
 #### 06-01-2018
 [webserver , Ubuntu 16.04 , lighttpd , php7 , mysql](https://github.com/theworlddecoded/linux-server/wiki/webserver-,-Ubuntu-16.04-,-lighttpd-,-php7-,-mysql)
 
