@@ -8,11 +8,6 @@
 
 ***
 
-#### 08-02-2016
-[lighttpd env variable](https://github.com/theworlddecoded/linux-server/wiki/lighttpd-ENV-variable)
-
-***
-
 #### 29-09-2015
 [bash + mysql + php](https://github.com/theworlddecoded/linux-server/wiki/bash---mysql---php)
 
