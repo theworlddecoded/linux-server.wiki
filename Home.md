@@ -1,8 +1,3 @@
-#### 06-01-2018
-[webserver , Ubuntu 16.04 , lighttpd , php7 , mysql](https://github.com/theworlddecoded/linux-server/wiki/webserver-,-Ubuntu-16.04-,-lighttpd-,-php7-,-mysql)
-
-***
-
 #### 05-07-2017
 [geoip without webserver](https://github.com/theworlddecoded/linux-server/wiki/geoip-without-webserver)
 
